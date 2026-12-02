@@ -1,0 +1,89 @@
+{
+  "_not": "Aşağıdaki blokları v1/manifest.json içine kopyalayıp version değerini (örn. 1.0.1) artırdığınızda TÜM iOS ve Android oyuncuları mağaza güncellemesi gerekmeden yeni eşyayı anında alır.",
+  "schema": 1,
+  "version": "1.0.1",
+  "minAppVersion": "1.0.0",
+  "updatedAt": "2026-12-10T10:00:00Z",
+  "catalog": {
+    "rod": [
+      {
+        "id": "r_yakamoz_gece",
+        "brand": "usta",
+        "name": "Yakamoz Gece Karbon 270",
+        "level": 6,
+        "price": 1450,
+        "power": 3.8,
+        "range": 48,
+        "maxKg": 18,
+        "isNew": true,
+        "desc": "Turkuaz fosforlu uçlu, gece avına özel yüksek hassasiyetli karbon kamış.",
+        "look": { "kind": "gold", "color": "#0d2640", "trim": "#38ffd6", "glowTip": "#38ffd6", "len": 2.7, "guides": 7, "reel": "spin", "handle": "eva" }
+      }
+    ]
+  },
+  "cosmetics": [
+    {
+      "id": "k_kis_bere",
+      "cat": "kiyafet",
+      "slot": "hat",
+      "name": "Kış Denizci Beresi",
+      "price": 14,
+      "level": 1,
+      "isNew": true,
+      "desc": "Soğuk kış sabahları için sıcak yün bere.",
+      "hat": "bere_pro",
+      "colors": ["#1e3a5f", "#132640", "#e6b85c"]
+    }
+  ],
+  "fish": {
+    "altin_sazan": {
+      "area": "gol",
+      "name": "Altın Göl Sazanı",
+      "latin": "Cyprinus carpio auratus",
+      "img": "sazan",
+      "imgUrl": "https://kakmese.github.io/yakamoz-content/v1/assets/fish/altin_sazan.webp",
+      "tint": "#f5c842",
+      "thick": 0.48,
+      "desc": "Yalnız şafakta parlayan nadir altın pullu göl sazanı.",
+      "typ": 58,
+      "min": 35,
+      "max": 115,
+      "wa": 0.0136,
+      "wb": 3.03,
+      "base": 145,
+      "bait": 2,
+      "strength": 2.4,
+      "rarity": 1.4,
+      "phases": ["safak", "aksam"],
+      "depth": [1.0, 3.2],
+      "habitat": "deep",
+      "baitTypes": ["dogal"]
+    }
+  },
+  "events": [
+    {
+      "id": "ev_haftasonu_bereketi",
+      "title": "Hafta Sonu Bereketi",
+      "badge": "Canlı Etkinlik",
+      "desc": "Tüm denizlerde +%20 Akçe, +%15 XP ve dükkânda %10 indirim!",
+      "start": "2026-12-12T00:00:00Z",
+      "end": "2026-12-15T23:59:59Z",
+      "priceMul": 1.2,
+      "xpMul": 1.15,
+      "pearlBonus": 1,
+      "shopDiscount": 0.1
+    }
+  ],
+  "giftCodes": [
+    {
+      "code": "KAPTAN1000",
+      "title": "Hafta Sonu Kaptan Hediyesi",
+      "expiresAt": "2027-01-31T23:59:59Z",
+      "reward": { "money": 1000, "pearls": 15, "baits": { "canli": 5 } }
+    }
+  ],
+  "i18n": {
+    "Yakamoz Gece Karbon 270": { "en": "Yakamoz Night Carbon 270", "de": "Yakamoz Nacht-Karbon 270" },
+    "Hafta Sonu Bereketi": { "en": "Weekend Bounty", "de": "Wochenend-Bonus", "es": "Botín de fin de semana", "fr": "Butin du week-end", "pt": "Bônus de fim de semana", "ru": "Бонус выходных", "ja": "週末ボーナス" }
+  }
+}

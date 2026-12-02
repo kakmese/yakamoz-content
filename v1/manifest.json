@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "updatedAt": "2026-12-02T10:00:00Z",
+  "storeConfig": {
+    "iapEnabled": false
+  },
+  "balance": {
+    "priceMul": 1,
+    "xpMul": 1
+  },
+  "catalog": {
+    "rod": [],
+    "reel": [],
+    "line": [],
+    "float": [],
+    "hook": [],
+    "cooler": [],
+    "bag": [],
+    "holder": [],
+    "motor": [],
+    "method": []
+  },
+  "cosmetics": [],
+  "fish": {},
+  "quests": [],
+  "bundles": [],
+  "events": [],
+  "announcements": [],
+  "giftCodes": [
+    {
+      "code": "YAKAMOZ2026",
+      "title": "Açılış Kaptan Hediyesi",
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "reward": {
+        "money": 500,
+        "pearls": 10,
+        "baits": {
+          "karides": 10
+        }
+      }
+    }
+  ],
+  "i18n": {
+    "Açılış Kaptan Hediyesi": {
+      "en": "Launch Captain Gift",
+      "de": "Start-Kapitänsgeschenk",
+      "es": "Regalo de lanzamiento",
+      "fr": "Cadeau de lancement",
+      "pt": "Presente de lançamento",
+      "ru": "Подарок капитану на запуск",
+      "ja": "リリース記念ギフト"
+    }
+  }
+}
