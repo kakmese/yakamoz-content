@@ -44,7 +44,7 @@
     {
       "id": "duyuru_v103_yilbasi",
       "title": "Yılbaşı Şöleni & v1.0.3 Başladı!",
-      "body": "İlk 100 kaptana 5,2 m bot ücretsiz! +%25 Akçe, +%20 XP aktif. Ayarlar > Hediye Kodu: YILBASI2027",
+      "body": "İlk 100 kaptana 5,2 m bot ücretsiz! +%25 Akçe, +%20 XP aktif. Hediye için: Ayarlar (⚙) → Canlı içerik & Hediye kodu → YILBASI2027",
       "start": "2026-12-07T00:00:00Z",
       "end": "2027-01-16T23:59:59Z"
     }
@@ -103,6 +103,15 @@
       "pt": "Festival Ano Novo e v1.0.3 ativos!",
       "ru": "Новогодний фестиваль и v1.0.3 уже здесь!",
       "ja": "新年イベント＆v1.0.3 開催中！"
+    },
+    "İlk 100 kaptana 5,2 m bot ücretsiz! +%25 Akçe, +%20 XP aktif. Hediye için: Ayarlar (⚙) → Canlı içerik & Hediye kodu → YILBASI2027": {
+      "en": "First 100 captains get a free 5.2m boat! +25% Coins & +20% XP active. Redeem gift: Settings (⚙) → Gift Code → YILBASI2027",
+      "de": "Gratis-5,2m-Boot für Top 100! +25% Münzen & +20% EP aktiv. Geschenk einlösen: Einstellungen (⚙) → Geschenkcode → YILBASI2027",
+      "es": "¡Barco de 5,2 m gratis para los 100 primeros! +25% Monedas y +20% XP. Canjear regalo: Ajustes (⚙) → Código regalo → YILBASI2027",
+      "fr": "Bateau 5,2 m offert aux 100 premiers ! +25% Pièces & +20% XP. Utiliser le code : Paramètres (⚙) → Code cadeau → YILBASI2027",
+      "pt": "Barco de 5,2 m grátis para os 100 primeiros! +25% Moedas e +20% XP. Resgatar: Configurações (⚙) → Código → YILBASI2027",
+      "ru": "Катер 5,2 м первым 100 капитанам бесплатно! +25% монет и +20% опыта. Активировать: Настройки (⚙) → Промокод → YILBASI2027",
+      "ja": "先着100名に5.2mボート無料！＋25%コイン＆＋20%経験値。特典コード入力：設定 (⚙) → ギフトコード → YILBASI2027"
     },
     "Yılbaşı Kaptan Hediyesi 2027": {
       "en": "New Year Captain Gift 2027",
