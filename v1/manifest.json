@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.0.0",
+  "version": "1.0.3",
   "minAppVersion": "1.0.0",
-  "updatedAt": "2026-12-02T10:00:00Z",
+  "updatedAt": "2026-12-07T19:30:00Z",
   "storeConfig": {
     "iapEnabled": false
   },
@@ -26,8 +26,29 @@
   "fish": {},
   "quests": [],
   "bundles": [],
-  "events": [],
-  "announcements": [],
+  "events": [
+    {
+      "id": "ev_yilbasi_2027_bereket",
+      "title": "Yılbaşı Açılış Şöleni 2027",
+      "badge": "Yılbaşı Etkinliği",
+      "desc": "Tüm denizlerde +%25 Akçe, +%20 XP, +1 İnci bonusu ve %15 indirim!",
+      "start": "2026-12-07T00:00:00Z",
+      "end": "2027-01-16T23:59:59Z",
+      "priceMul": 1.25,
+      "xpMul": 1.2,
+      "pearlBonus": 1,
+      "shopDiscount": 0.1
+    }
+  ],
+  "announcements": [
+    {
+      "id": "duyuru_v103_yilbasi",
+      "title": "Yılbaşı Şöleni & v1.0.3 Başladı!",
+      "body": "İlk 100 kaptana 5,2 m bot ücretsiz! +%25 Akçe, +%20 XP aktif. Ayarlar > Hediye Kodu: YILBASI2027",
+      "start": "2026-12-07T00:00:00Z",
+      "end": "2027-01-16T23:59:59Z"
+    }
+  ],
   "giftCodes": [
     {
       "code": "YAKAMOZ2026",
@@ -38,6 +59,19 @@
         "pearls": 10,
         "baits": {
           "karides": 10
+        }
+      }
+    },
+    {
+      "code": "YILBASI2027",
+      "title": "Yılbaşı Kaptan Hediyesi 2027",
+      "expiresAt": "2027-01-16T23:59:59Z",
+      "reward": {
+        "money": 2027,
+        "pearls": 20,
+        "baits": {
+          "karides": 15,
+          "canli": 5
         }
       }
     }
@@ -51,6 +85,33 @@
       "pt": "Presente de lançamento",
       "ru": "Подарок капитану на запуск",
       "ja": "リリース記念ギフト"
+    },
+    "Yılbaşı Açılış Şöleni 2027": {
+      "en": "New Year Launch Event 2027",
+      "de": "Neujahrs-Startfest 2027",
+      "es": "Festival Año Nuevo 2027",
+      "fr": "Festival Nouvel An 2027",
+      "pt": "Festival Ano Novo 2027",
+      "ru": "Новогодний фестиваль 2027",
+      "ja": "新年ローンチ祭 2027"
+    },
+    "Yılbaşı Şöleni & v1.0.3 Başladı!": {
+      "en": "New Year Event & v1.0.3 Live!",
+      "de": "Neujahrsfest & v1.0.3 gestartet!",
+      "es": "¡Festival Año Nuevo y v1.0.3 activos!",
+      "fr": "Festival Nouvel An & v1.0.3 en ligne !",
+      "pt": "Festival Ano Novo e v1.0.3 ativos!",
+      "ru": "Новогодний фестиваль и v1.0.3 уже здесь!",
+      "ja": "新年イベント＆v1.0.3 開催中！"
+    },
+    "Yılbaşı Kaptan Hediyesi 2027": {
+      "en": "New Year Captain Gift 2027",
+      "de": "Neujahrs-Kapitänsgeschenk 2027",
+      "es": "Regalo de Año Nuevo 2027",
+      "fr": "Cadeau du Nouvel An 2027",
+      "pt": "Presente de Ano Novo 2027",
+      "ru": "Новогодний подарок капитану 2027",
+      "ja": "2027年新年キャプテンギフト"
     }
   }
 }
